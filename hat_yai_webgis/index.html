@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hat Yai Web GIS</title>
+
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">GIS</div>
+      <div class="brand-text">
+        <div class="brand-title">Hat Yai Web GIS</div>
+        <div class="brand-subtitle">Songkhla, Thailand • Interactive Map Dashboard</div>
+      </div>
+    </div>
+
+    <!-- 🔽 เพิ่มปุ่มตรงนี้ -->
+    <div class="topbar-actions">
+      <a href="./flood.html" class="btn btn-primary">
+        🌊 ข้อมูลน้ำท่วม
+      </a>
+
+      <div class="status-pill" id="statusPill">
+        <span class="dot"></span>
+        <span>Ready</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Layout -->
+  <main class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <section class="card">
+        <div class="card-title">สืบค้นสถานที่</div>
+        <div class="search">
+          <input id="searchInput" class="input" type="text" placeholder="พิมพ์ชื่อสถานที่ แล้วกด Enter" />
+          <button id="btnSearch" class="btn btn-primary">ค้นหา</button>
+        </div>
+        <div class="help">
+          ระบบค้นหาจาก <b>จุดเดิม</b> และ <b>จุดที่เพิ่มเอง</b><br/>
+          ผลลัพธ์จะแสดงในเลเยอร์ <b>“ผลการสืบค้น”</b> (เปิด/ปิดได้)
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="actions">
+          <button id="btnClearSearch" class="btn btn-ghost">ล้างผลสืบค้น</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-title">จัดการตำแหน่ง</div>
+
+        <div class="mode-grid">
+          <button id="btnAddMode" class="btn btn-ghost">
+            <span class="icon">＋</span>
+            <span>โหมดเพิ่มจุด: ปิด</span>
+          </button>
+
+          <button id="btnDeleteMode" class="btn btn-ghost">
+            <span class="icon">🗑</span>
+            <span>โหมดลบจุด: ปิด</span>
+          </button>
+        </div>
+
+        <div class="help">
+          <b>โหมดเพิ่ม:</b> เปิดโหมด → คลิกบนแผนที่ → ใส่ชื่อ<br/>
+          <b>โหมดลบ:</b> เปิดโหมด → คลิก “จุดที่เพิ่มเอง” → ยืนยันลบ
+        </div>
+
+        <div class="divider"></div>
+
+        <button id="btnClearAll" class="btn btn-danger">ล้างจุดที่เพิ่มทั้งหมด</button>
+      </section>
+
+      <footer class="footer">
+        <span>© Web GIS</span>
+        <span class="sep">•</span>
+        <span>Leaflet</span>
+      </footer>
+    </aside>
+
+    <!-- Map Area -->
+    <section class="mapwrap">
+      <div id="map" class="map"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

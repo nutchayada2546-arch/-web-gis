@@ -1,0 +1,200 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 1,
+        "name": "วัดฉื่อฉาง"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47206813116179,
+          7.008609268370378
+        ],
+        "type": "Point"
+      },
+      "id": 0
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 2,
+        "Name ": "วัดถาวรวราราม"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47281853786313,
+          7.009986477203768
+        ],
+        "type": "Point"
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 3,
+        "Name ": "庆寿寺"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4725614054625,
+          7.009938931643205
+        ],
+        "type": "Point"
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 4,
+        "Name ": "วัดมริอัมมันหาดใหญ่ Srimaha MariAmman Hatyai"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47382042019666,
+          7.0082185623529085
+        ],
+        "type": "Point"
+      },
+      "id": 3
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 5,
+        "Name ": "กุศลธรรมมูลนิธิหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47578749175261,
+          7.008052748615043
+        ],
+        "type": "Point"
+      },
+      "id": 4
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 6,
+        "Name ": "合艾同聲善堂 มูลนิธิท่งเซี๊ยะตั๊ง หาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47603528447866,
+          7.009013142071197
+        ],
+        "type": "Point"
+      },
+      "id": 5
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 7,
+        "Name ": "วัดมงคลเทพาราม"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47509236977066,
+          7.0105867346935185
+        ],
+        "type": "Point"
+      },
+      "id": 6
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id": 8,
+        "Name": "วัดมงคลเทพาราม (วัดปากน้ำ)"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47516647095443,
+          7.011213371581576
+        ],
+        "type": "Point"
+      },
+      "id": 7
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id": 9,
+        "Name ": "วัดแม่พระประจักษ์เมืองลูร์ด หาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47565721857103,
+          7.005049782692467
+        ],
+        "type": "Point"
+      },
+      "id": 8
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 10,
+        "Name ": "วัดกวนอิมกิ้วซื่ออัม"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47333490454855,
+          7.0041072480425015
+        ],
+        "type": "Point"
+      },
+      "id": 9
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 11,
+        "Name ": "วัดรัศมีรุ่งโรจน์"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47284423966437,
+          7.003299271513725
+        ],
+        "type": "Point"
+      },
+      "id": 10
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 12,
+        "Name ": "ศาลเจ้าแม่ทับทิม 泰南海南會館"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4721702135667,
+          7.004568776511164
+        ],
+        "type": "Point"
+      },
+      "id": 11
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 13,
+        "Name ": "วัดเลียนฮัวเกาะ"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47145300212748,
+          7.002180533871879
+        ],
+        "type": "Point"
+      },
+      "id": 12
+    }
+  ]
+}

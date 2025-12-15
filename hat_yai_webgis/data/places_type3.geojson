@@ -1,0 +1,290 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 1,
+        "Name ": "โรงพยาบาลธนบุรี ราษฎร์ยินดี"
+      },
+      "geometry": {
+        "coordinates": [
+          100.48047924796901,
+          7.000687466814512
+        ],
+        "type": "Point"
+      },
+      "id": 0
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 2,
+        "Name ": "โรงพยาบาลกรุงเทพหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.48639988090429,
+          7.015885086301353
+        ],
+        "type": "Point"
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 3,
+        "Name ": "N Health คลินิกเทคนิคการแพทย์ สาขาหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.48614822122187,
+          7.016983109847388
+        ],
+        "type": "Point"
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 4,
+        "Name ": "คลินิก หมอบุญจริง พิสุทธิ์"
+      },
+      "geometry": {
+        "coordinates": [
+          100.48340155029291,
+          7.0086974910509525
+        ],
+        "type": "Point"
+      },
+      "id": 3
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 5,
+        "Name ": "จงสวัสดิ์คลินิก"
+      },
+      "geometry": {
+        "coordinates": [
+          100.48227909204502,
+          7.009130665708341
+        ],
+        "type": "Point"
+      },
+      "id": 4
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 6,
+        "Name ": "ศูนย์บริการสาธารณสุขสามชัย"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47922750916786,
+          7.013582020638026
+        ],
+        "type": "Point"
+      },
+      "id": 5
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id": 7,
+        "Name": "โรงพยาบาลมิตรภาพสามัคคี"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47536667549195,
+          7.009488207117556
+        ],
+        "type": "Point"
+      },
+      "id": 6
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 8,
+        "Name ": "Dr. Boon Chong Hospital"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4718029757953,
+          7.009984780196746
+        ],
+        "type": "Point"
+      },
+      "id": 7
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 9,
+        "Name ": "คลินิกเวชปฏิบัติครอบครัวโรงพยาบาลหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4705048198091,
+          7.016925975172725
+        ],
+        "type": "Point"
+      },
+      "id": 8
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 10,
+        "Name ": "เเพทย์เเผนไทย โรงพยาบาลหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47042614782913,
+          7.017410911565847
+        ],
+        "type": "Point"
+      },
+      "id": 9
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 11,
+        "Name ": "โรงพยาบาลหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4674300499276,
+          7.016650244007025
+        ],
+        "type": "Point"
+      },
+      "id": 10
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 12,
+        "Name ": "ตึกอุบัติเหตุและฉุกเฉิน โรงพยาบาลหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.46757123953597,
+          7.016437681927314
+        ],
+        "type": "Point"
+      },
+      "id": 11
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 13,
+        "Name ": "โรงพยาบาลหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.46715071201032,
+          7.016826288922303
+        ],
+        "type": "Point"
+      },
+      "id": 12
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 14,
+        "Name ": "โรงพยาบาลศิครินทร์ หาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.46970293098332,
+          7.022465649754352
+        ],
+        "type": "Point"
+      },
+      "id": 13
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": "14 ",
+        "Name": "โรงพยาบาลค่ายเสนาณรงค์"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4990715501068,
+          7.020042618460437
+        ],
+        "type": "Point"
+      },
+      "id": 14
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 15,
+        "Name ": "โรงพยาบาลสงขลานครินทร์ เวชวิวัฒน์"
+      },
+      "geometry": {
+        "coordinates": [
+          100.49466439513196,
+          7.006401363188459
+        ],
+        "type": "Point"
+      },
+      "id": 15
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 16,
+        "Name ": "อาคารรัตนชีวรักษ์"
+      },
+      "geometry": {
+        "coordinates": [
+          100.49358994419407,
+          7.0066730717815915
+        ],
+        "type": "Point"
+      },
+      "id": 16
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 16,
+        "Name ": "โรงพยาบาลการแพทย์แผนไทย มหาวิทยาลัยสงขลานครินทร์"
+      },
+      "geometry": {
+        "coordinates": [
+          100.49871727883698,
+          7.002227675877734
+        ],
+        "type": "Point"
+      },
+      "id": 17
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 17,
+        "Name ": "สถานีสุขภาพโรงพยาบาลหาดใหญ่ ไดอาน่า"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47778295555992,
+          6.99714643481083
+        ],
+        "type": "Point"
+      },
+      "id": 18
+    }
+  ]
+}

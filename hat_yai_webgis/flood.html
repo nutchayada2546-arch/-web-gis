@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flood Dashboard - Hat Yai</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./css/flood.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">🌊</div>
+      <div>
+        <div class="title">Flood Dashboard</div>
+        <div class="sub">Hat Yai, Songkhla • ข้อมูลสถานการณ์น้ำ</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="navlink" href="./index.html">← กลับหน้าแผนที่หลัก</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="panel">
+      <h2>สืบค้น</h2>
+
+      <label class="label">ค้นหาชื่อสถานี / จุด</label>
+      <input id="searchInput" class="input" type="text" placeholder="พิมพ์ชื่อแล้วกด Enter" />
+
+      <div class="row">
+        <button id="btnSearch" class="btn primary">สืบค้น</button>
+        <button id="btnClear" class="btn">ล้างผล</button>
+      </div>
+
+     
+
+     
+
+      <hr class="hr"/>
+
+      <div class="note">
+        <b>แหล่งข้อมูล:</b> RID (กรมชลประทาน) <br/>
+        <b>ไฟล์:</b> data/rid_waterlevel_hatyai_20251213.geojson
+      </div>
+    </aside>
+
+    <section class="mapwrap">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./js/flood.js"></script>
+</body>
+</html>

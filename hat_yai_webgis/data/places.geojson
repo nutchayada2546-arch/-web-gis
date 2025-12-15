@@ -1,0 +1,230 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 1,
+        "Name ": "สำนักงานเทศบาลนครหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47284046018234,
+          7.015524609743693
+        ],
+        "type": "Point"
+      },
+      "id": 0
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 3,
+        "Name ": "สำนักงานสรรพากรพื้นที่สาขาหาดใหญ่ 1"
+      },
+      "geometry": {
+        "coordinates": [
+          100.45714388168255,
+          7.002302130664887
+        ],
+        "type": "Point"
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 4,
+        "Name ": "ที่ว่าการอำเภอหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.45716118561376,
+          7.002145755842093
+        ],
+        "type": "Point"
+      },
+      "id": 3
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 5,
+        "Name ": "ห้องเสมียนตราอำเภอหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.45691616774309,
+          7.002059234976073
+        ],
+        "type": "Point"
+      },
+      "id": 4
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 6,
+        "Name ": "อันวีกษณา"
+      },
+      "geometry": {
+        "coordinates": [
+          100.45424204860711,
+          7.001175183111272
+        ],
+        "type": "Point"
+      },
+      "id": 5
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 7,
+        "Name ": "สำนักงานสาธารณสุขอำเภอหาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4553913811115,
+          7.004825470775842
+        ],
+        "type": "Point"
+      },
+      "id": 6
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id": 7,
+        "Name": "ศูนย์อำนวยการเดินสำรวจออกโฉนดที่ดินจังหวัดสงขลา-นครศรีธรรมราช"
+      },
+      "geometry": {
+        "coordinates": [
+          100.45063699120374,
+          7.003294540699741
+        ],
+        "type": "Point"
+      },
+      "id": 7
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 8,
+        "Name ": "ด่านความมั่นคงที่ ๒ (หาดใหญ่ใน)"
+      },
+      "geometry": {
+        "coordinates": [
+          100.44402127398752,
+          6.998840168458429
+        ],
+        "type": "Point"
+      },
+      "id": 8
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 9,
+        "Name ": "คงจันทร์ การโยธา"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4414343997422,
+          6.9957733574866126
+        ],
+        "type": "Point"
+      },
+      "id": 9
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 9,
+        "Name ": "สำนักงานหาดใหญ่ กฟผ."
+      },
+      "geometry": {
+        "coordinates": [
+          100.43359282577143,
+          6.995513854799995
+        ],
+        "type": "Point"
+      },
+      "id": 10
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 10,
+        "Name ": "การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย สถานีไฟฟ้าแรงสูงหาดใหญ่1"
+      },
+      "geometry": {
+        "coordinates": [
+          100.43378516376589,
+          6.9955577784228495
+        ],
+        "type": "Point"
+      },
+      "id": 11
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 11,
+        "Name ": "สถานีไฟฟ้าแรงสูงหาดใหญ่1"
+      },
+      "geometry": {
+        "coordinates": [
+          100.43297040994338,
+          6.995322476204407
+        ],
+        "type": "Point"
+      },
+      "id": 12
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 12,
+        "Name ": "สำนักงานเทศบาลเมืองควนลัง"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4305296219053,
+          6.990675960698667
+        ],
+        "type": "Point"
+      },
+      "id": 13
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id": 13,
+        "Name ": "สำนักงาน ป.ป.ท. เขตพื้นที่ 9 : PACC Office Area 9"
+      },
+      "geometry": {
+        "coordinates": [
+          100.43940537914625,
+          6.9849216164087835
+        ],
+        "type": "Point"
+      },
+      "id": 14
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id": 14,
+        "Name ": "สำนักงาน คปภ. เชคอินนี้นะค้าาาา"
+      },
+      "geometry": {
+        "coordinates": [
+          100.45508246651798,
+          7.017012904730819
+        ],
+        "type": "Point"
+      },
+      "id": 14
+    }
+  ]
+}

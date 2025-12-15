@@ -1,0 +1,232 @@
+
+
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Id": 1,
+        "Name ": "โลตัส หาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.49151206296841,
+          7.007279631444419
+        ],
+        "type": "Point"
+      },
+      "id": 0
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 2,
+        "Name ": "เซ็นทรัล หาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4829367891731,
+          6.991856868469924
+        ],
+        "type": "Point"
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 3,
+        "Name ": "Tops หาดใหญ่ เฟติวัล"
+      },
+      "geometry": {
+        "coordinates": [
+          100.48063773575018,
+          6.993051116169553
+        ],
+        "type": "Point"
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 4,
+        "Name ": "ไดอาน่า หาดใหญ่ ช็อปปิ้ง คอมเพล็กซ์"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47825055639242,
+          6.997940457287328
+        ],
+        "type": "Point"
+      },
+      "id": 3
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 5,
+        "Name ": "ห้างสรรพสินค้าโอเดี้ยน"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47134829540119,
+          7.004598489580928
+        ],
+        "type": "Point"
+      },
+      "id": 4
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 6,
+        "Name ": "Lee Gardens Plaza Shopping Mall"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47183099409057,
+          7.005582587359811
+        ],
+        "type": "Point"
+      },
+      "id": 5
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 7,
+        "Name ": "หาดใหญ่สันติสุข"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47025412733177,
+          7.005291748424142
+        ],
+        "type": "Point"
+      },
+      "id": 6
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 8,
+        "Name ": "ทอปส์ โรบินสันหาดใหญ่ ซิตี้"
+      },
+      "geometry": {
+        "coordinates": [
+          100.46873038329142,
+          7.0035530814636076
+        ],
+        "type": "Point"
+      },
+      "id": 7
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 9,
+        "Name ": "โรบินสัน หาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.46873410007595,
+          7.003010069079096
+        ],
+        "type": "Point"
+      },
+      "id": 8
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 10,
+        "Name ": "Plaza Shoping Hatyai"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4697263298948,
+          7.0117299225951655
+        ],
+        "type": "Point"
+      },
+      "id": 9
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 11,
+        "Name ": "สยามนครินทร์ ออฟฟิศบาย"
+      },
+      "geometry": {
+        "coordinates": [
+          100.47730978429865,
+          7.017528277093817
+        ],
+        "type": "Point"
+      },
+      "id": 10
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 12,
+        "Name ": "บิ๊กซี เอ็กซ์ตร้า หาดใหญ่"
+      },
+      "geometry": {
+        "coordinates": [
+          100.48532136689374,
+          7.019942639077698
+        ],
+        "type": "Point"
+      },
+      "id": 11
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id": 13,
+        "Name ": "หาดใหญ่วิลเลจ"
+      },
+      "geometry": {
+        "coordinates": [
+          100.49967921227903,
+          7.029440224762681
+        ],
+        "type": "Point"
+      },
+      "id": 12
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 14,
+        "Name": "บิ๊กซี ซูเปอร์เซ็นเตอร์ หาดใหญ่ คลองแห"
+      },
+      "geometry": {
+        "coordinates": [
+          100.4678119725861,
+          7.038111422335234
+        ],
+        "type": "Point"
+      },
+      "id": 13
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Id ": 15,
+        "Name ": "โลตัส หาดใหญ่ 2"
+      },
+      "geometry": {
+        "coordinates": [
+          100.44333481573119,
+          7.00103322187384
+        ],
+        "type": "Point"
+      },
+      "id": 14
+    }
+  ]
+}

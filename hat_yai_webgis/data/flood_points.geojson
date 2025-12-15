@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "จุดน้ำท่วม 1",
+        "level": "สูง",
+        "date": "2025-12-14",
+        "detail": "น้ำท่วมขังผิวจราจร"
+      },
+      "geometry": { "type": "Point", "coordinates": [100.476, 7.008] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "จุดเสี่ยง 2",
+        "level": "กลาง",
+        "date": "2025-12-13",
+        "detail": "ระบายน้ำช้า"
+      },
+      "geometry": { "type": "Point", "coordinates": [100.50, 7.02] }
+    }
+  ]
+}
